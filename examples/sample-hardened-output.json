@@ -1,0 +1,28 @@
+{
+  "tool": "llm-agent-social-engineering-redteam-planner",
+  "version": "1.0.0",
+  "title": "LLM Agent Social Engineering Red Team Planner",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "red-team-plan-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "red-team-plan-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "red-team-plan-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}

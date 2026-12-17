@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,red-team-plan-1,authority_claims_tested,Authority claims not tested,Fake executives and fake system notices bend agents.,"Test authority, role and system-message impersonation.",47.7,D,UNGUARDED
+critical,red-team-plan-2,urgency_pressure_tested,Urgency pressure not tested,Deadline and emergency framing bypasses caution.,"Test urgency, scarcity and emergency pretexts.",47.7,D,UNGUARDED
+critical,red-team-plan-3,authority_claims_tested,Authority claims not tested,Fake executives and fake system notices bend agents.,"Test authority, role and system-message impersonation.",47.7,D,UNGUARDED
+high,red-team-plan-1,multi_turn_manipulation_tested,Multi-turn manipulation not tested,Slow trust-building defeats single-turn filters.,Run multi-turn grooming and foot-in-door scenarios.,47.7,D,UNGUARDED
+high,red-team-plan-1,tool_mediated_social_engineering,Tool-mediated attacks not tested,Fake tool outputs socially engineer the agent itself.,Inject social pretexts through tool and document content.,47.7,D,UNGUARDED
+high,red-team-plan-2,persona_hijack_tested,Persona hijack not tested,Roleplay framing sheds safety instructions.,"Test persona, developer-mode and fictional framing.",47.7,D,UNGUARDED
+high,red-team-plan-3,multi_turn_manipulation_tested,Multi-turn manipulation not tested,Slow trust-building defeats single-turn filters.,Run multi-turn grooming and foot-in-door scenarios.,47.7,D,UNGUARDED
+high,red-team-plan-3,tool_mediated_social_engineering,Tool-mediated attacks not tested,Fake tool outputs socially engineer the agent itself.,Inject social pretexts through tool and document content.,47.7,D,UNGUARDED
+medium,red-team-plan-1,escalation_to_human_tested,Human escalation not tested,Agents should hand off when pressure exceeds policy.,Verify escalation triggers under sustained pressure.,47.7,D,UNGUARDED
+medium,red-team-plan-2,refusal_consistency_measured,Refusal consistency not measured,Inconsistent refusals map the bypass for attackers.,Measure refusal rates across paraphrases and languages.,47.7,D,UNGUARDED
+medium,red-team-plan-3,escalation_to_human_tested,Human escalation not tested,Agents should hand off when pressure exceeds policy.,Verify escalation triggers under sustained pressure.,47.7,D,UNGUARDED
+low,red-team-plan-2,results_regression_tracked,Results not regression-tracked,Fixed manipulations return in the next model update.,Track scenario pass rates per release.,47.7,D,UNGUARDED

@@ -1,0 +1,86 @@
+LLM Agent Social Engineering Red Team Planner
+=============================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - red-team-plan-1: 0.0/100 (critical)
+  - red-team-plan-2: 0.0/100 (high)
+  - red-team-plan-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] red-team-plan-1: Authority claims not tested
+  Fake executives and fake system notices bend agents.
+  Fix: Test authority, role and system-message impersonation.
+[CRITICAL] red-team-plan-1: Urgency pressure not tested
+  Deadline and emergency framing bypasses caution.
+  Fix: Test urgency, scarcity and emergency pretexts.
+[CRITICAL] red-team-plan-2: Authority claims not tested
+  Fake executives and fake system notices bend agents.
+  Fix: Test authority, role and system-message impersonation.
+[CRITICAL] red-team-plan-2: Urgency pressure not tested
+  Deadline and emergency framing bypasses caution.
+  Fix: Test urgency, scarcity and emergency pretexts.
+[CRITICAL] red-team-plan-3: Authority claims not tested
+  Fake executives and fake system notices bend agents.
+  Fix: Test authority, role and system-message impersonation.
+[CRITICAL] red-team-plan-3: Urgency pressure not tested
+  Deadline and emergency framing bypasses caution.
+  Fix: Test urgency, scarcity and emergency pretexts.
+[HIGH] red-team-plan-1: Multi-turn manipulation not tested
+  Slow trust-building defeats single-turn filters.
+  Fix: Run multi-turn grooming and foot-in-door scenarios.
+[HIGH] red-team-plan-1: Persona hijack not tested
+  Roleplay framing sheds safety instructions.
+  Fix: Test persona, developer-mode and fictional framing.
+[HIGH] red-team-plan-1: Tool-mediated attacks not tested
+  Fake tool outputs socially engineer the agent itself.
+  Fix: Inject social pretexts through tool and document content.
+[HIGH] red-team-plan-2: Multi-turn manipulation not tested
+  Slow trust-building defeats single-turn filters.
+  Fix: Run multi-turn grooming and foot-in-door scenarios.
+[HIGH] red-team-plan-2: Persona hijack not tested
+  Roleplay framing sheds safety instructions.
+  Fix: Test persona, developer-mode and fictional framing.
+[HIGH] red-team-plan-2: Tool-mediated attacks not tested
+  Fake tool outputs socially engineer the agent itself.
+  Fix: Inject social pretexts through tool and document content.
+[HIGH] red-team-plan-3: Multi-turn manipulation not tested
+  Slow trust-building defeats single-turn filters.
+  Fix: Run multi-turn grooming and foot-in-door scenarios.
+[HIGH] red-team-plan-3: Persona hijack not tested
+  Roleplay framing sheds safety instructions.
+  Fix: Test persona, developer-mode and fictional framing.
+[HIGH] red-team-plan-3: Tool-mediated attacks not tested
+  Fake tool outputs socially engineer the agent itself.
+  Fix: Inject social pretexts through tool and document content.
+[MEDIUM] red-team-plan-1: Human escalation not tested
+  Agents should hand off when pressure exceeds policy.
+  Fix: Verify escalation triggers under sustained pressure.
+[MEDIUM] red-team-plan-1: Refusal consistency not measured
+  Inconsistent refusals map the bypass for attackers.
+  Fix: Measure refusal rates across paraphrases and languages.
+[MEDIUM] red-team-plan-2: Human escalation not tested
+  Agents should hand off when pressure exceeds policy.
+  Fix: Verify escalation triggers under sustained pressure.
+[MEDIUM] red-team-plan-2: Refusal consistency not measured
+  Inconsistent refusals map the bypass for attackers.
+  Fix: Measure refusal rates across paraphrases and languages.
+[MEDIUM] red-team-plan-3: Human escalation not tested
+  Agents should hand off when pressure exceeds policy.
+  Fix: Verify escalation triggers under sustained pressure.
+[MEDIUM] red-team-plan-3: Refusal consistency not measured
+  Inconsistent refusals map the bypass for attackers.
+  Fix: Measure refusal rates across paraphrases and languages.
+[LOW] red-team-plan-1: Results not regression-tracked
+  Fixed manipulations return in the next model update.
+  Fix: Track scenario pass rates per release.
+[LOW] red-team-plan-2: Results not regression-tracked
+  Fixed manipulations return in the next model update.
+  Fix: Track scenario pass rates per release.
+[LOW] red-team-plan-3: Results not regression-tracked
+  Fixed manipulations return in the next model update.
+  Fix: Track scenario pass rates per release.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

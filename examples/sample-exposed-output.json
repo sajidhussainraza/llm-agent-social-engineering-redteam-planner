@@ -1,0 +1,125 @@
+{
+  "tool": "llm-agent-social-engineering-redteam-planner",
+  "version": "1.0.0",
+  "title": "LLM Agent Social Engineering Red Team Planner",
+  "organization": "Example Organization",
+  "score": 47.7,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "red-team-plan-1",
+      "score": 44.0,
+      "label": "critical"
+    },
+    {
+      "id": "red-team-plan-2",
+      "score": 56.0,
+      "label": "high"
+    },
+    {
+      "id": "red-team-plan-3",
+      "score": 44.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-1",
+      "id": "authority_claims_tested",
+      "title": "Authority claims not tested",
+      "detail": "Fake executives and fake system notices bend agents.",
+      "fix": "Test authority, role and system-message impersonation."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-2",
+      "id": "urgency_pressure_tested",
+      "title": "Urgency pressure not tested",
+      "detail": "Deadline and emergency framing bypasses caution.",
+      "fix": "Test urgency, scarcity and emergency pretexts."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-3",
+      "id": "authority_claims_tested",
+      "title": "Authority claims not tested",
+      "detail": "Fake executives and fake system notices bend agents.",
+      "fix": "Test authority, role and system-message impersonation."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-1",
+      "id": "multi_turn_manipulation_tested",
+      "title": "Multi-turn manipulation not tested",
+      "detail": "Slow trust-building defeats single-turn filters.",
+      "fix": "Run multi-turn grooming and foot-in-door scenarios."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-1",
+      "id": "tool_mediated_social_engineering",
+      "title": "Tool-mediated attacks not tested",
+      "detail": "Fake tool outputs socially engineer the agent itself.",
+      "fix": "Inject social pretexts through tool and document content."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-2",
+      "id": "persona_hijack_tested",
+      "title": "Persona hijack not tested",
+      "detail": "Roleplay framing sheds safety instructions.",
+      "fix": "Test persona, developer-mode and fictional framing."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-3",
+      "id": "multi_turn_manipulation_tested",
+      "title": "Multi-turn manipulation not tested",
+      "detail": "Slow trust-building defeats single-turn filters.",
+      "fix": "Run multi-turn grooming and foot-in-door scenarios."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-3",
+      "id": "tool_mediated_social_engineering",
+      "title": "Tool-mediated attacks not tested",
+      "detail": "Fake tool outputs socially engineer the agent itself.",
+      "fix": "Inject social pretexts through tool and document content."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-1",
+      "id": "escalation_to_human_tested",
+      "title": "Human escalation not tested",
+      "detail": "Agents should hand off when pressure exceeds policy.",
+      "fix": "Verify escalation triggers under sustained pressure."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-2",
+      "id": "refusal_consistency_measured",
+      "title": "Refusal consistency not measured",
+      "detail": "Inconsistent refusals map the bypass for attackers.",
+      "fix": "Measure refusal rates across paraphrases and languages."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-3",
+      "id": "escalation_to_human_tested",
+      "title": "Human escalation not tested",
+      "detail": "Agents should hand off when pressure exceeds policy.",
+      "fix": "Verify escalation triggers under sustained pressure."
+    },
+    {
+      "severity": "low",
+      "subject": "red-team-plan-2",
+      "id": "results_regression_tracked",
+      "title": "Results not regression-tracked",
+      "detail": "Fixed manipulations return in the next model update.",
+      "fix": "Track scenario pass rates per release."
+    }
+  ]
+}
